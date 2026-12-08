@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ink_prefs_file" translatable="false">ink_calendar</string>
+    <string name="app_name" translatable="false">Ink Calendar</string>
+    <string name="launcher_label">Calendar</string>
+    <string name="prev_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="prev_period">Previous period</string>
+    <string name="next_period">Next period</string>
+    <string name="prev_year">Previous year</string>
+    <string name="next_year">Next year</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="all_day">All day</string>
+    <string name="no_events">No events</string>
+    <string name="no_title">Untitled</string>
+    <string name="permission_explain">Ink Calendar needs access to your calendars to show and edit events.</string>
+    <string name="event">Event</string>
+    <string name="new_event">New event</string>
+    <string name="edit_event">Edit event</string>
+    <string name="delete_event">Delete event</string>
+    <string name="delete_confirm">Tap again to delete</string>
+    <string name="event_gone">Event was deleted</string>
+    <string name="title_hint">Title</string>
+    <string name="event_start">Starts</string>
+    <string name="event_end">Ends</string>
+    <string name="event_calendar">Calendar</string>
+    <string name="event_location">Location</string>
+    <string name="event_notes">Notes</string>
+    <string name="event_repeat">Repeat</string>
+    <string name="event_repeats">Repeats</string>
+    <string name="event_reminders">Reminder</string>
+    <string name="repeat_none">Does not repeat</string>
+    <string name="repeat_daily">Every day</string>
+    <string name="repeat_weekly">Every week</string>
+    <string name="repeat_monthly">Every month</string>
+    <string name="repeat_yearly">Every year</string>
+    <string name="repeat_custom">Custom repeat</string>
+    <string name="reminder_none">None</string>
+    <string name="reminder_at_start">At start</string>
+    <string name="reminder_short_start">At start</string>
+    <string name="reminder_short_minutes">10 min</string>
+    <string name="reminder_short_30_minutes">30 min</string>
+    <string name="reminder_short_hour">1 hour</string>
+    <string name="reminder_short_day">1 day</string>
+    <string name="end_before_start">End cannot be before start</string>
+    <string name="not_saved">Could not save the event</string>
+    <string name="no_calendars">No writable calendars found</string>
+    <string name="local_calendar">Local</string>
+    <string name="account_local">On this device</string>
+    <string name="time_range">%1$s – %2$s</string>
+    <string name="time_from">from %1$s</string>
+    <string name="time_until">until %1$s</string>
+    <string name="day_today_suffix">%1$s · Today</string>
+    <string name="day_tomorrow_suffix">%1$s · Tomorrow</string>
+    <string name="settings">Settings</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_haptic_buttons">Buttons</string>
+    <string name="settings_calendars">Calendars</string>
+    <string name="settings_new_events">New events</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="reminders_hint">Show notifications for upcoming events.</string>
+    <string name="channel_reminders">Event reminders</string>
+    <string name="snooze">Snooze 10 min</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="ready">Done</string>
+    <string name="open_menu">Open menu</string>
+    <string name="close_menu">Close menu</string>
+    <string name="menu_views">Views</string>
+    <string name="view_agenda">Agenda</string>
+    <string name="view_three_days">3 days</string>
+    <string name="view_work_week">Work week</string>
+    <string name="view_week">Week</string>
+    <string name="view_month">Month</string>
+    <string name="view_year">Year</string>
+    <string name="earlier_hours">Earlier hours</string>
+    <string name="later_hours">Later hours</string>
+    <string name="widget_label">Month</string>
+    <string name="widget_description">Monthly calendar and upcoming events.</string>
+    <string name="agenda_widget_label">Agenda</string>
+    <string name="agenda_widget_description">Upcoming events list for the next days.</string>
+    <string name="widget_no_access">Open Ink Calendar to allow calendar access.</string>
+    <string name="about_license">Ink Calendar is free software under the GNU General Public License v3.</string>
+    <string name="about_privacy">Ink Calendar reads only your device calendars and sends no data anywhere.</string>
+
+    <plurals name="minutes_before">
+        <item quantity="one">%1$d minute before</item>
+        <item quantity="other">%1$d minutes before</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">%1$d hour before</item>
+        <item quantity="other">%1$d hours before</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="launcher_label">Сообщения</string>
+    <string name="settings">Настройки</string>
+
+    <string name="category_favorites">Избранное</string>
+    <string name="category_contacts">Контакты</string>
+    <string name="category_other">Прочие</string>
+    <string name="category_all">Все</string>
+
+    <string name="permission_rationale">Чтобы показать переписки, Ink Messages нужен доступ к сообщениям и контактам.</string>
+    <string name="empty_favorites">Нет переписок с избранными контактами</string>
+    <string name="empty_contacts">Нет переписок с контактами</string>
+    <string name="empty_other">Нет сообщений с номеров не из контактов</string>
+    <string name="empty_all">Сообщений нет</string>
+    <string name="empty_thread">В этой переписке нет сообщений</string>
+
+    <string name="you_prefix">Я: %1$s</string>
+    <string name="attachment_image">[Фото]</string>
+    <string name="attachment_other">[Вложение]</string>
+    <string name="attachment_contact">[Контакт]</string>
+    <string name="attachment_audio">[Аудио]</string>
+    <string name="attachment_video">[Видео]</string>
+    <string name="attachment_mms">[MMS]</string>
+
+    <string name="date_today">Сегодня</string>
+    <string name="date_yesterday">Вчера</string>
+    <string name="date_yesterday_short">вчера</string>
+    <string name="date_day_month">%1$d %2$s</string>
+    <string name="date_day_month_year">%1$d %2$s %3$d</string>
+    <string-array name="months_short">
+        <item>янв</item>
+        <item>фев</item>
+        <item>мар</item>
+        <item>апр</item>
+        <item>мая</item>
+        <item>июн</item>
+        <item>июл</item>
+        <item>авг</item>
+        <item>сен</item>
+        <item>окт</item>
+        <item>ноя</item>
+        <item>дек</item>
+    </string-array>
+    <string-array name="months_full">
+        <item>января</item>
+        <item>февраля</item>
+        <item>марта</item>
+        <item>апреля</item>
+        <item>мая</item>
+        <item>июня</item>
+        <item>июля</item>
+        <item>августа</item>
+        <item>сентября</item>
+        <item>октября</item>
+        <item>ноября</item>
+        <item>декабря</item>
+    </string-array>
+
+    <string name="settings_start_category">Открывать при запуске</string>
+    <string name="start_last">Последняя открытая</string>
+    <string name="me">Я</string>
+    <string name="compose">Написать</string>
+    <string name="compose_title">Новое сообщение</string>
+    <string name="compose_to">Кому</string>
+    <string name="compose_to_number">Написать на %1$s</string>
+    <string name="message_field">Сообщение</string>
+    <string name="send">Отправить</string>
+    <string name="sending">отправка…</string>
+    <string name="send_failed_retry">Не отправлено — повторить</string>
+    <string name="draft_prefix">Черновик: %1$s</string>
+    <string name="sms_counter">%1$d SMS · осталось %2$d</string>
+    <string name="sim_choice">SIM %1$d %2$s</string>
+    <string name="time_with_sim">%1$s · SIM %2$d</string>
+    <string name="not_default_banner">Ink Messages не выбрано для SMS, поэтому сообщения можно только читать.</string>
+    <string name="make_default">Сделать основным</string>
+    <string name="action_reply">Ответить</string>
+    <string name="action_mark_read">Прочитано</string>
+    <string name="action_copy_code">Копировать %1$s</string>
+    <string name="mms_pending">MMS · %s</string>
+    <string name="mms_download">Загрузить</string>
+    <string name="mms_download_failed">Не загружено — загрузить</string>
+    <string name="mms_downloading">загрузка…</string>
+    <string name="open_image">Фото</string>
+    <string name="open_contact">Контакт</string>
+    <string name="open_audio">Аудио</string>
+    <string name="open_video">Видео</string>
+    <string name="open_file">Файл</string>
+    <string name="attachment_named">%1$s: %2$s</string>
+    <string name="no_app">Нечем открыть</string>
+    <string name="viewer_title">Фото</string>
+    <string name="save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="save_failed">Не сохранено</string>
+    <string name="share">Поделиться</string>
+    <string name="call">Позвонить</string>
+    <string name="more">Ещё</string>
+    <string name="mark_unread">Непрочитано</string>
+    <string name="block">Заблокировать</string>
+    <string name="unblock">Разблокировать</string>
+    <string name="delete_thread">Удалить переписку</string>
+    <string name="delete_confirm">Точно удалить?</string>
+    <string name="copy">Копировать</string>
+    <string name="forward">Переслать</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_message_confirm">Удалить?</string>
+    <string name="cancel">Отмена</string>
+    <string name="search">Поиск</string>
+    <string name="search_conversations">Переписки</string>
+    <string name="search_messages">Сообщения</string>
+    <string name="search_nothing">Ничего не найдено</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="notifications_hint">Звук и вибрацию для каждой категории настраивает система.</string>
+    <string name="settings_blocked">Заблокированные номера</string>
+    <string name="blocked_none">Заблокированных номеров нет.</string>
+    <string name="blocked_unavailable">Список доступен, когда Ink Messages выбрано для SMS.</string>
+    <string name="settings_sms_app">Приложение для SMS</string>
+    <string name="sms_app_yes">Ink Messages выбрано для SMS.</string>
+    <string name="about_license">Ink Messages — свободная программа под лицензией GNU General Public License v3.</string>
+    <string name="about_privacy">Ink Messages не выходит в интернет: у него нет разрешения INTERNET.</string>
+    <string name="about_mmslib">Разбор MMS из AOSP Messaging — Apache License 2.0</string>
+</resources>
